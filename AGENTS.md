@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep LexForge's deterministic evidence and rights checks in a shared browser-safe module, separate from server-only AI prompts, so the same rules are testable without inference.
+- Use three sequential Gemini prompt roles and deterministic verification between steps; do not treat quotation matching or rights flags as legal certification.
+- Keep the hackathon workbench views on the index route; export explicit workspace files rather than persisting sensitive product inputs in browser storage.
